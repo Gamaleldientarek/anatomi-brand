@@ -1,0 +1,978 @@
+{
+  "name": "Anatomi design tokens",
+  "version": "1.0.0",
+  "about": "The source for anatomi-tokens.css. Edit a value here, then run scripts/build-tokens.py. Use roles in designs and code; primitives only where no role fits.",
+  "modes": {
+    "bright": "The default. White and Paper",
+    "blue": "A bold section on the Blue",
+    "volt": "The second, rarer bold section, on the volt"
+  },
+  "primitives": {
+    "blue/50": {"value": "#F5F7FE", "css": "--blue-50"},
+    "blue/100": {"value": "#E2E8FB", "css": "--blue-100"},
+    "blue/200": {"value": "#C1CEF7", "css": "--blue-200"},
+    "blue/300": {"value": "#94AAF2", "css": "--blue-300"},
+    "blue/400": {"value": "#6984ED", "css": "--blue-400"},
+    "blue/500": {"value": "#4960E9", "css": "--blue-500"},
+    "blue/600": {"value": "#3846E6", "css": "--blue-600", "use": "The Blue, the brand and action colour"},
+    "blue/700": {"value": "#2A2CCC", "css": "--blue-700"},
+    "blue/800": {"value": "#1F20A1", "css": "--blue-800"},
+    "blue/900": {"value": "#16177C", "css": "--blue-900"},
+    "blue/950": {"value": "#0F0F61", "css": "--blue-950"},
+    "neutral/50": {"value": "#F4F8F6", "css": "--neutral-50"},
+    "neutral/100": {"value": "#E5E9E7", "css": "--neutral-100"},
+    "neutral/200": {"value": "#CBD0CD", "css": "--neutral-200"},
+    "neutral/300": {"value": "#A7AEAA", "css": "--neutral-300"},
+    "neutral/400": {"value": "#858D89", "css": "--neutral-400"},
+    "neutral/500": {"value": "#69706C", "css": "--neutral-500"},
+    "neutral/600": {"value": "#565F5A", "css": "--neutral-600"},
+    "neutral/700": {"value": "#424B46", "css": "--neutral-700"},
+    "neutral/800": {"value": "#303934", "css": "--neutral-800"},
+    "neutral/900": {"value": "#202B25", "css": "--neutral-900"},
+    "neutral/950": {"value": "#14211A", "css": "--neutral-950", "use": "Ink"},
+    "volt": {"value": "#BBFF4F", "css": "--volt", "use": "The volt, the one accent"},
+    "paper": {"value": "#F6F3EA", "css": "--paper", "use": "Paper, the second ground"},
+    "white": {"value": "#FFFFFF", "css": "--white", "use": "White, the first ground"},
+    "volt-hover": {"value": "#9CDD1B", "css": "--volt-hover", "use": "The volt button, hovered"},
+    "volt-pressed": {"value": "#89C50F", "css": "--volt-pressed", "use": "The volt button, pressed"},
+    "red": {"value": "#A90F03", "css": "--red", "use": "Errors; in data, the Poor band and complaints"},
+    "orange": {"value": "#D75A08", "css": "--orange", "use": "Data marks only: the Below average band"},
+    "yellow": {"value": "#D4C011", "css": "--yellow", "use": "Data marks only: the Average band"},
+    "green": {"value": "#088E56", "css": "--green", "use": "Data marks only: the Strong band and praise"}
+  },
+  "roles": {
+    "brand/blue": {
+      "css": "--color-brand-blue",
+      "use": "The Blue itself, where the mode must not change it",
+      "modes": {
+        "bright": {"ref": "blue/600", "value": "#3846E6"},
+        "blue": {"ref": "blue/600", "value": "#3846E6"},
+        "volt": {"ref": "blue/600", "value": "#3846E6"}
+      }
+    },
+    "brand/volt": {
+      "css": "--color-brand-volt",
+      "use": "The volt itself: a fill under Ink on light grounds",
+      "modes": {"bright": {"ref": "volt", "value": "#BBFF4F"}, "blue": {"ref": "volt", "value": "#BBFF4F"}, "volt": {"ref": "volt", "value": "#BBFF4F"}}
+    },
+    "brand/ink": {
+      "css": "--color-brand-ink",
+      "use": "Ink itself",
+      "modes": {
+        "bright": {"ref": "neutral/950", "value": "#14211A"},
+        "blue": {"ref": "neutral/950", "value": "#14211A"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "brand/paper": {
+      "css": "--color-brand-paper",
+      "use": "Paper itself",
+      "modes": {"bright": {"ref": "paper", "value": "#F6F3EA"}, "blue": {"ref": "paper", "value": "#F6F3EA"}, "volt": {"ref": "paper", "value": "#F6F3EA"}}
+    },
+    "brand/white": {
+      "css": "--color-brand-white",
+      "use": "White itself",
+      "modes": {"bright": {"ref": "white", "value": "#FFFFFF"}, "blue": {"ref": "white", "value": "#FFFFFF"}, "volt": {"ref": "white", "value": "#FFFFFF"}}
+    },
+    "ground/first": {
+      "css": "--color-ground-first",
+      "use": "The section's main ground",
+      "modes": {"bright": {"ref": "white", "value": "#FFFFFF"}, "blue": {"ref": "blue/600", "value": "#3846E6"}, "volt": {"ref": "volt", "value": "#BBFF4F"}}
+    },
+    "ground/second": {
+      "css": "--color-ground-second",
+      "use": "The section's second ground",
+      "modes": {"bright": {"ref": "paper", "value": "#F6F3EA"}, "blue": {"ref": "blue/700", "value": "#2A2CCC"}, "volt": {"ref": "volt", "value": "#BBFF4F"}}
+    },
+    "ground/dark": {
+      "css": "--color-ground-dark",
+      "use": "A dark panel inside the section",
+      "modes": {
+        "bright": {"ref": "neutral/950", "value": "#14211A"},
+        "blue": {"ref": "blue/700", "value": "#2A2CCC"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "ground/mist": {
+      "css": "--color-ground-mist",
+      "use": "The flat mist field, Bright only; every word on it is text/primary",
+      "modes": {
+        "bright": {"ref": "blue/200", "value": "#C1CEF7"},
+        "blue": {"ref": "blue/600", "value": "#3846E6"},
+        "volt": {"ref": "volt", "value": "#BBFF4F"}
+      }
+    },
+    "text/primary": {
+      "css": "--color-text-primary",
+      "use": "Headlines and body text",
+      "modes": {
+        "bright": {"ref": "neutral/950", "value": "#14211A"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "text/secondary": {
+      "css": "--color-text-secondary",
+      "use": "Supporting text; never on the mist",
+      "modes": {
+        "bright": {"ref": "neutral/700", "value": "#424B46"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "text/small-print": {
+      "css": "--color-text-small-print",
+      "use": "Small print and labels",
+      "modes": {
+        "bright": {"ref": "neutral/600", "value": "#565F5A"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "text/muted": {
+      "css": "--color-text-muted",
+      "use": "Dates and captions",
+      "modes": {
+        "bright": {"ref": "neutral/600", "value": "#565F5A"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "text/on-dark": {
+      "css": "--color-text-on-dark",
+      "use": "Body text and labels on ground/dark",
+      "modes": {
+        "bright": {"ref": "neutral/100", "value": "#E5E9E7"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/100", "value": "#E5E9E7"}
+      }
+    },
+    "text/link": {
+      "css": "--color-text-link",
+      "use": "A link inside body text",
+      "modes": {
+        "bright": {"ref": "blue/700", "value": "#2A2CCC"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "action/default": {
+      "css": "--color-action-default",
+      "use": "The button's fill; in Bright, also a link that stands alone at weight 600",
+      "modes": {
+        "bright": {"ref": "blue/600", "value": "#3846E6"},
+        "blue": {"ref": "volt", "value": "#BBFF4F"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "action/hover": {
+      "css": "--color-action-hover",
+      "use": "The button's fill, hovered",
+      "modes": {
+        "bright": {"ref": "blue/700", "value": "#2A2CCC"},
+        "blue": {"ref": "volt-hover", "value": "#9CDD1B"},
+        "volt": {"ref": "neutral/800", "value": "#303934"}
+      }
+    },
+    "action/pressed": {
+      "css": "--color-action-pressed",
+      "use": "The button's fill, pressed",
+      "modes": {
+        "bright": {"ref": "blue/800", "value": "#1F20A1"},
+        "blue": {"ref": "volt-pressed", "value": "#89C50F"},
+        "volt": {"ref": "neutral/700", "value": "#424B46"}
+      }
+    },
+    "action/label": {
+      "css": "--color-action-label",
+      "use": "The button's label in every ready state",
+      "modes": {
+        "bright": {"ref": "white", "value": "#FFFFFF"},
+        "blue": {"ref": "neutral/950", "value": "#14211A"},
+        "volt": {"ref": "volt", "value": "#BBFF4F"}
+      }
+    },
+    "action/on-dark": {
+      "css": "--color-action-on-dark",
+      "use": "A link on ground/dark",
+      "modes": {
+        "bright": {"ref": "blue/200", "value": "#C1CEF7"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "blue/200", "value": "#C1CEF7"}
+      }
+    },
+    "action/on-dark-fill": {
+      "css": "--color-action-on-dark-fill",
+      "use": "The button's fill on ground/dark",
+      "modes": {"bright": {"ref": "volt", "value": "#BBFF4F"}, "blue": {"ref": "volt", "value": "#BBFF4F"}, "volt": {"ref": "volt", "value": "#BBFF4F"}}
+    },
+    "action/on-dark-label": {
+      "css": "--color-action-on-dark-label",
+      "use": "The button's label on ground/dark",
+      "modes": {
+        "bright": {"ref": "neutral/950", "value": "#14211A"},
+        "blue": {"ref": "neutral/950", "value": "#14211A"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "focus/ring": {
+      "css": "--color-focus-ring",
+      "use": "The focus ring on ground/first and ground/second",
+      "modes": {
+        "bright": {"ref": "blue/400", "value": "#6984ED"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "border/field": {
+      "css": "--color-border-field",
+      "use": "A field's edge",
+      "modes": {
+        "bright": {"ref": "neutral/400", "value": "#858D89"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "signal": {
+      "css": "--color-signal",
+      "use": "The one volt mark in a view",
+      "modes": {"bright": {"ref": "volt", "value": "#BBFF4F"}, "blue": {"ref": "volt", "value": "#BBFF4F"}, "volt": {"ref": "volt", "value": "#BBFF4F"}}
+    },
+    "action/on-dark-fill-hover": {
+      "css": "--color-action-on-dark-fill-hover",
+      "use": "The same button, hovered",
+      "modes": {
+        "bright": {"ref": "volt-hover", "value": "#9CDD1B"},
+        "blue": {"ref": "volt-hover", "value": "#9CDD1B"},
+        "volt": {"ref": "volt-hover", "value": "#9CDD1B"}
+      }
+    },
+    "action/on-dark-fill-pressed": {
+      "css": "--color-action-on-dark-fill-pressed",
+      "use": "The same button, pressed",
+      "modes": {
+        "bright": {"ref": "volt-pressed", "value": "#89C50F"},
+        "blue": {"ref": "volt-pressed", "value": "#89C50F"},
+        "volt": {"ref": "volt-pressed", "value": "#89C50F"}
+      }
+    },
+    "focus/ring-on-dark": {
+      "css": "--color-focus-ring-on-dark",
+      "use": "The focus ring on ground/dark",
+      "modes": {"bright": {"ref": "white", "value": "#FFFFFF"}, "blue": {"ref": "white", "value": "#FFFFFF"}, "volt": {"ref": "white", "value": "#FFFFFF"}}
+    },
+    "field/fill": {
+      "css": "--color-field-fill",
+      "use": "A field's fill: a White sheet on every ground",
+      "modes": {"bright": {"ref": "white", "value": "#FFFFFF"}, "blue": {"ref": "white", "value": "#FFFFFF"}, "volt": {"ref": "white", "value": "#FFFFFF"}}
+    },
+    "field/text": {
+      "css": "--color-field-text",
+      "use": "What is typed in a field",
+      "modes": {
+        "bright": {"ref": "neutral/950", "value": "#14211A"},
+        "blue": {"ref": "neutral/950", "value": "#14211A"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "field/placeholder": {
+      "css": "--color-field-placeholder",
+      "use": "A field's placeholder",
+      "modes": {
+        "bright": {"ref": "neutral/600", "value": "#565F5A"},
+        "blue": {"ref": "neutral/600", "value": "#565F5A"},
+        "volt": {"ref": "neutral/600", "value": "#565F5A"}
+      }
+    },
+    "status/error": {
+      "css": "--color-status-error",
+      "use": "The error chip, an invalid field's border, the form summary's frame",
+      "modes": {"bright": {"ref": "red", "value": "#A90F03"}, "blue": {"ref": "red", "value": "#A90F03"}, "volt": {"ref": "red", "value": "#A90F03"}}
+    },
+    "status/error-text": {
+      "css": "--color-status-error-text",
+      "use": "The error message under a field, set on the section's ground",
+      "modes": {
+        "bright": {"ref": "red", "value": "#A90F03"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "status/warning": {
+      "css": "--color-status-warning",
+      "use": "The warning chip",
+      "modes": {
+        "bright": {"ref": "neutral/950", "value": "#14211A"},
+        "blue": {"ref": "neutral/950", "value": "#14211A"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "status/success": {
+      "css": "--color-status-success",
+      "use": "The success chip",
+      "modes": {
+        "bright": {"ref": "blue/600", "value": "#3846E6"},
+        "blue": {"ref": "blue/600", "value": "#3846E6"},
+        "volt": {"ref": "blue/600", "value": "#3846E6"}
+      }
+    },
+    "status/info": {
+      "css": "--color-status-info",
+      "use": "The note chip",
+      "modes": {
+        "bright": {"ref": "neutral/600", "value": "#565F5A"},
+        "blue": {"ref": "neutral/600", "value": "#565F5A"},
+        "volt": {"ref": "neutral/600", "value": "#565F5A"}
+      }
+    },
+    "action/disabled-fill": {
+      "css": "--color-action-disabled-fill",
+      "use": "A switched-off button's fill",
+      "modes": {
+        "bright": {"ref": "neutral/100", "value": "#E5E9E7"},
+        "blue": {"ref": "neutral/100", "value": "#E5E9E7"},
+        "volt": {"ref": "neutral/100", "value": "#E5E9E7"}
+      }
+    },
+    "action/disabled-label": {
+      "css": "--color-action-disabled-label",
+      "use": "A switched-off button's label",
+      "modes": {
+        "bright": {"ref": "neutral/600", "value": "#565F5A"},
+        "blue": {"ref": "neutral/600", "value": "#565F5A"},
+        "volt": {"ref": "neutral/600", "value": "#565F5A"}
+      }
+    },
+    "action/on-dark-disabled-fill": {
+      "css": "--color-action-on-dark-disabled-fill",
+      "use": "A switched-off button's fill on ground/dark",
+      "modes": {
+        "bright": {"ref": "neutral/800", "value": "#303934"},
+        "blue": {"ref": "neutral/100", "value": "#E5E9E7"},
+        "volt": {"ref": "neutral/800", "value": "#303934"}
+      }
+    },
+    "action/on-dark-disabled-label": {
+      "css": "--color-action-on-dark-disabled-label",
+      "use": "A switched-off button's label on ground/dark",
+      "modes": {
+        "bright": {"ref": "neutral/200", "value": "#CBD0CD"},
+        "blue": {"ref": "neutral/600", "value": "#565F5A"},
+        "volt": {"ref": "neutral/200", "value": "#CBD0CD"}
+      }
+    },
+    "field/disabled-fill": {
+      "css": "--color-field-disabled-fill",
+      "use": "A switched-off field's fill",
+      "modes": {
+        "bright": {"ref": "neutral/100", "value": "#E5E9E7"},
+        "blue": {"ref": "neutral/100", "value": "#E5E9E7"},
+        "volt": {"ref": "neutral/100", "value": "#E5E9E7"}
+      }
+    },
+    "field/disabled-border": {
+      "css": "--color-field-disabled-border",
+      "use": "A switched-off field's edge",
+      "modes": {
+        "bright": {"ref": "neutral/200", "value": "#CBD0CD"},
+        "blue": {"ref": "neutral/200", "value": "#CBD0CD"},
+        "volt": {"ref": "neutral/200", "value": "#CBD0CD"}
+      }
+    },
+    "field/disabled-text": {
+      "css": "--color-field-disabled-text",
+      "use": "A switched-off field's value",
+      "modes": {
+        "bright": {"ref": "neutral/700", "value": "#424B46"},
+        "blue": {"ref": "neutral/700", "value": "#424B46"},
+        "volt": {"ref": "neutral/700", "value": "#424B46"}
+      }
+    },
+    "score/poor": {
+      "css": "--color-score-poor",
+      "use": "The Poor band's bar, arc and band mark",
+      "modes": {"bright": {"ref": "red", "value": "#A90F03"}, "blue": {"ref": "red", "value": "#A90F03"}, "volt": {"ref": "red", "value": "#A90F03"}}
+    },
+    "score/below-average": {
+      "css": "--color-score-below-average",
+      "use": "The Below average band",
+      "modes": {"bright": {"ref": "orange", "value": "#D75A08"}, "blue": {"ref": "orange", "value": "#D75A08"}, "volt": {"ref": "orange", "value": "#D75A08"}}
+    },
+    "score/average": {
+      "css": "--color-score-average",
+      "use": "The Average band",
+      "modes": {"bright": {"ref": "yellow", "value": "#D4C011"}, "blue": {"ref": "yellow", "value": "#D4C011"}, "volt": {"ref": "yellow", "value": "#D4C011"}}
+    },
+    "score/strong": {
+      "css": "--color-score-strong",
+      "use": "The Strong band",
+      "modes": {"bright": {"ref": "green", "value": "#088E56"}, "blue": {"ref": "green", "value": "#088E56"}, "volt": {"ref": "green", "value": "#088E56"}}
+    },
+    "score/empty": {
+      "css": "--color-score-empty",
+      "use": "A gauge's track and the empty bars of a band mark",
+      "modes": {
+        "bright": {"ref": "neutral/100", "value": "#E5E9E7"},
+        "blue": {"ref": "neutral/100", "value": "#E5E9E7"},
+        "volt": {"ref": "neutral/100", "value": "#E5E9E7"}
+      }
+    },
+    "score/track": {
+      "css": "--color-score-track",
+      "use": "The track behind a ranking bar",
+      "modes": {
+        "bright": {"ref": "neutral/50", "value": "#F4F8F6"},
+        "blue": {"ref": "neutral/50", "value": "#F4F8F6"},
+        "volt": {"ref": "neutral/50", "value": "#F4F8F6"}
+      }
+    },
+    "review/complaint": {
+      "css": "--color-review-complaint",
+      "use": "A complaint's tag mark and share",
+      "modes": {"bright": {"ref": "red", "value": "#A90F03"}, "blue": {"ref": "red", "value": "#A90F03"}, "volt": {"ref": "red", "value": "#A90F03"}}
+    },
+    "review/mixed": {
+      "css": "--color-review-mixed",
+      "use": "A mixed review's tag mark and share",
+      "modes": {
+        "bright": {"ref": "neutral/300", "value": "#A7AEAA"},
+        "blue": {"ref": "neutral/300", "value": "#A7AEAA"},
+        "volt": {"ref": "neutral/300", "value": "#A7AEAA"}
+      }
+    },
+    "review/praise": {
+      "css": "--color-review-praise",
+      "use": "Praise: its tag mark and share",
+      "modes": {"bright": {"ref": "green", "value": "#088E56"}, "blue": {"ref": "green", "value": "#088E56"}, "volt": {"ref": "green", "value": "#088E56"}}
+    },
+    "pattern/ground/white": {
+      "css": "--color-pattern-ground-white",
+      "use": "A lit-grid pattern's ground",
+      "modes": {"bright": {"ref": "white", "value": "#FFFFFF"}, "blue": {"ref": "blue/600", "value": "#3846E6"}, "volt": {"ref": "volt", "value": "#BBFF4F"}}
+    },
+    "pattern/ground/paper": {
+      "css": "--color-pattern-ground-paper",
+      "use": "A lit-grid pattern's ground",
+      "modes": {"bright": {"ref": "paper", "value": "#F6F3EA"}, "blue": {"ref": "blue/600", "value": "#3846E6"}, "volt": {"ref": "volt", "value": "#BBFF4F"}}
+    },
+    "pattern/mark/ink": {
+      "css": "--color-pattern-mark-ink",
+      "use": "A lit-grid pattern's marks",
+      "modes": {
+        "bright": {"ref": "neutral/950", "value": "#14211A"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    },
+    "pattern/mark/blue": {
+      "css": "--color-pattern-mark-blue",
+      "use": "A lit-grid pattern's marks",
+      "modes": {
+        "bright": {"ref": "blue/600", "value": "#3846E6"},
+        "blue": {"ref": "white", "value": "#FFFFFF"},
+        "volt": {"ref": "neutral/950", "value": "#14211A"}
+      }
+    }
+  },
+  "pattern_opacity": {
+    "pattern/rest/ink": {
+      "css": "--pattern-rest-ink",
+      "use": "The resting marks of a lit-grid pattern, as opacity",
+      "modes": {"bright": 0.11, "blue": 0.15, "volt": 0.12}
+    },
+    "pattern/rest/blue-on-white": {
+      "css": "--pattern-rest-blue-on-white",
+      "use": "The resting marks of a lit-grid pattern, as opacity",
+      "modes": {"bright": 0.14, "blue": 0.15, "volt": 0.12}
+    },
+    "pattern/rest/blue-on-paper": {
+      "css": "--pattern-rest-blue-on-paper",
+      "use": "The resting marks of a lit-grid pattern, as opacity",
+      "modes": {"bright": 0.15, "blue": 0.15, "volt": 0.12}
+    }
+  },
+  "score_bands": [
+    {"word": "Poor", "from": 0.0, "to": 2.9, "role": "score/poor", "bars": 1, "status": "working"},
+    {"word": "Below average", "from": 3.0, "to": 5.9, "role": "score/below-average", "bars": 2, "status": "working"},
+    {"word": "Average", "from": 6.0, "to": 7.9, "role": "score/average", "bars": 3, "status": "working"},
+    {"word": "Strong", "from": 8.0, "to": 10.0, "role": "score/strong", "bars": 4, "status": "working"}
+  ],
+  "gradients": {
+    "mist": {
+      "css": "--gradient-mist",
+      "angle": 180,
+      "use": "The light hero, Bright only. Every word on it is Ink",
+      "stops": [
+        {"at": 0.0, "value": "#C1CEF7"},
+        {"at": 16.67, "value": "#CBD6F9"},
+        {"at": 33.33, "value": "#D5DEFA"},
+        {"at": 50.0, "value": "#E0E6FB"},
+        {"at": 66.67, "value": "#EAEFFD"},
+        {"at": 83.33, "value": "#F4F7FE"},
+        {"at": 100.0, "value": "#FFFFFF"}
+      ]
+    },
+    "blue-soft": {
+      "css": "--gradient-blue-soft",
+      "angle": 180,
+      "use": "Small fields and tiles. White type on the flat foot only, the lower 40 percent",
+      "stops": [
+        {"at": 0.0, "value": "#6984ED"},
+        {"at": 15.0, "value": "#5B76EC"},
+        {"at": 30.0, "value": "#4E68EA"},
+        {"at": 45.0, "value": "#4258E8"},
+        {"at": 60.0, "value": "#3846E6"},
+        {"at": 100.0, "value": "#3846E6"}
+      ]
+    },
+    "turn": {
+      "css": "--gradient-turn",
+      "angle": 180,
+      "use": "White into the Blue, once a page, where the page moves into its close. One White headline in the last third, nothing else on it",
+      "min_height": {"css": "--gradient-turn-height", "desktop": 480, "phone": 440},
+      "stops": [
+        {"at": 0.0, "value": "#FFFFFF"},
+        {"at": 3.3, "value": "#FEFEFF"},
+        {"at": 6.7, "value": "#FCFDFF"},
+        {"at": 10.0, "value": "#F9FAFE"},
+        {"at": 13.3, "value": "#F4F6FE"},
+        {"at": 16.7, "value": "#EFF2FD"},
+        {"at": 20.0, "value": "#E8EDFC"},
+        {"at": 23.3, "value": "#E1E7FB"},
+        {"at": 26.7, "value": "#D8E0FA"},
+        {"at": 30.0, "value": "#CFD9F9"},
+        {"at": 33.3, "value": "#C6D2F8"},
+        {"at": 36.7, "value": "#BCCAF7"},
+        {"at": 40.0, "value": "#B2C2F6"},
+        {"at": 43.3, "value": "#A7BAF4"},
+        {"at": 46.7, "value": "#9DB1F3"},
+        {"at": 50.0, "value": "#92A9F2"},
+        {"at": 53.3, "value": "#88A0F1"},
+        {"at": 56.7, "value": "#7E97F0"},
+        {"at": 60.0, "value": "#748EEF"},
+        {"at": 63.3, "value": "#6B86ED"},
+        {"at": 66.7, "value": "#627DEC"},
+        {"at": 70.0, "value": "#5B75EB"},
+        {"at": 73.3, "value": "#536DEB"},
+        {"at": 76.7, "value": "#4D65EA"},
+        {"at": 80.0, "value": "#485EE9"},
+        {"at": 83.3, "value": "#4358E8"},
+        {"at": 86.7, "value": "#3F52E7"},
+        {"at": 90.0, "value": "#3C4DE7"},
+        {"at": 93.3, "value": "#3A49E6"},
+        {"at": 96.7, "value": "#3847E6"},
+        {"at": 100.0, "value": "#3846E6"}
+      ]
+    }
+  },
+  "spacing": {
+    "unit": "px",
+    "phone_max_width": {"value": 640, "status": "working"},
+    "steps": {
+      "space/0": {"value": 0, "css": "--space-0"},
+      "space/2": {"value": 2, "css": "--space-2", "use": "a focus ring's offset"},
+      "space/4": {"value": 4, "css": "--space-4", "use": "the inside of a tag"},
+      "space/8": {"value": 8, "css": "--space-8"},
+      "space/12": {"value": 12, "css": "--space-12", "use": "the gap between a button's icon and its word"},
+      "space/16": {"value": 16, "css": "--space-16"},
+      "space/24": {"value": 24, "css": "--space-24"},
+      "space/32": {"value": 32, "css": "--space-32"},
+      "space/48": {"value": 48, "css": "--space-48"},
+      "space/64": {"value": 64, "css": "--space-64"},
+      "space/96": {"value": 96, "css": "--space-96"},
+      "space/128": {"value": 128, "css": "--space-128", "use": "the opening of a page"}
+    },
+    "roles": {
+      "space/tight": {
+        "css": "--space-tight",
+        "use": "an icon and its label, a label and its field, the rows of a list",
+        "desktop": {"ref": "space/8", "value": 8},
+        "phone": {"ref": "space/8", "value": 8}
+      },
+      "space/control": {
+        "css": "--space-control",
+        "use": "the inside of a button, field or chip, left and right; every control is 48 px tall",
+        "desktop": {"ref": "space/16", "value": 16},
+        "phone": {"ref": "space/16", "value": 16}
+      },
+      "space/item": {
+        "css": "--space-item",
+        "use": "inside a card, a headline and its lead, one card or field and the next, the gutter",
+        "desktop": {"ref": "space/24", "value": 24},
+        "phone": {"ref": "space/16", "value": 16}
+      },
+      "space/group": {
+        "css": "--space-group",
+        "use": "a heading and what follows it, one group and the next",
+        "desktop": {"ref": "space/48", "value": 48},
+        "phone": {"ref": "space/32", "value": 32}
+      },
+      "space/section": {
+        "css": "--space-section",
+        "use": "the top and the bottom of a page section",
+        "desktop": {"ref": "space/96", "value": 96},
+        "phone": {"ref": "space/64", "value": 64}
+      },
+      "space/margin": {"css": "--space-margin", "use": "the page edge", "desktop": {"ref": "space/64", "value": 64}, "phone": {"ref": "space/16", "value": 16}}
+    }
+  },
+  "radius": {
+    "radius/control": {"css": "--radius-control", "value": 2, "unit": "px", "use": "Every button and every field, in every state, on every ground"}
+  },
+  "fonts": {
+    "latin": {
+      "css": "--font-latin",
+      "family": "Plus Jakarta Sans",
+      "use": "Latin display, headings, labels, and every score in both languages",
+      "stack": "\"Plus Jakarta Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif"
+    },
+    "text": {
+      "css": "--font-text",
+      "family": "Azm X",
+      "use": "Latin lead and body text",
+      "stack": "\"Azm X\", system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif"
+    },
+    "arabic": {
+      "css": "--font-arabic",
+      "family": "thmanyah sans",
+      "use": "Arabic display and headings",
+      "stack": "\"thmanyah sans\", \"Azm X\", system-ui, \"Geeza Pro\", \"Segoe UI\", \"Noto Sans Arabic\", Tahoma, sans-serif"
+    },
+    "arabic-text": {
+      "css": "--font-arabic-text",
+      "family": "Azm X",
+      "use": "Arabic lead, body text and labels",
+      "stack": "\"Azm X\", system-ui, \"Geeza Pro\", \"Segoe UI\", \"Noto Sans Arabic\", Tahoma, sans-serif"
+    }
+  },
+  "type_roles": {
+    "display": {"font": "latin", "weight": 800},
+    "heading": {"font": "latin", "weight": 700},
+    "label": {"font": "latin", "weight": 600},
+    "figure": {"font": "latin", "weight": 600},
+    "lead": {"font": "text", "weight": 500},
+    "body": {"font": "text", "weight": 400},
+    "arabic-display": {"font": "arabic", "weight": 900},
+    "arabic-heading": {"font": "arabic", "weight": 700},
+    "arabic-body": {"font": "arabic-text", "weight": 400},
+    "arabic-label": {"font": "arabic-text", "weight": 500}
+  },
+  "motion": {
+    "durations": {
+      "press": {"css": "--duration-press", "ms": 80, "travel_px": 4, "use": "A button's fill as the pointer arrives"},
+      "state": {"css": "--duration-state", "ms": 160, "travel_px": 8, "use": "A button let go; every fade for reduced motion"},
+      "enter": {"css": "--duration-enter", "ms": 240, "travel_px": 12, "use": "A panel or verdict arriving"},
+      "move": {"css": "--duration-move", "ms": 320, "travel_px": 16, "use": "A screen or card arriving"},
+      "reveal": {"css": "--duration-reveal", "ms": 480, "travel_px": 24, "use": "A larger piece arriving"},
+      "fill": {"css": "--duration-fill", "ms": 640, "travel_px": 32, "use": "A bar drawing and its score counting up; nothing travels 32 px"}
+    },
+    "easings": {
+      "settle": {"css": "--ease-settle", "value": "cubic-bezier(0.2, 0, 0, 1)", "use": "Every arrival and change of state"},
+      "leave": {"css": "--ease-leave", "value": "cubic-bezier(0.4, 0, 1, 1)", "use": "Only what leaves for good, one duration shorter than it came"}
+    }
+  },
+  "contrast": {
+    "text": [
+      {"when": "36 px and up, or 24 px and up at weight 700", "lc": 45},
+      {"when": "24 px and up, or 16 px and up at weight 600", "lc": 60},
+      {"when": "everything smaller or lighter", "lc": 75}
+    ],
+    "wcag": {"text": 4.5, "large_text": 3.0, "large_is": "24 px and up, or 18.66 px and up at weight 700"},
+    "mark": {"ratio": 3.0, "lc": 45},
+    "edge": {"ratio": 3.0},
+    "pairings": [
+      {
+        "name": "Body text, first ground",
+        "fg": "text/primary",
+        "bg": "ground/first",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Secondary text, first ground",
+        "fg": "text/secondary",
+        "bg": "ground/first",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Muted text, first ground",
+        "fg": "text/muted",
+        "bg": "ground/first",
+        "kind": "text",
+        "size": 15,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Small print, first ground",
+        "fg": "text/small-print",
+        "bg": "ground/first",
+        "kind": "text",
+        "size": 13,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Link in body text, first ground",
+        "fg": "text/link",
+        "bg": "ground/first",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Link that stands alone, first ground",
+        "fg": "action/default",
+        "bg": "ground/first",
+        "kind": "text",
+        "size": 17,
+        "weight": 600,
+        "modes": ["bright"]
+      },
+      {
+        "name": "Body text, second ground",
+        "fg": "text/primary",
+        "bg": "ground/second",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Secondary text, second ground",
+        "fg": "text/secondary",
+        "bg": "ground/second",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Muted text, second ground",
+        "fg": "text/muted",
+        "bg": "ground/second",
+        "kind": "text",
+        "size": 15,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Small print, second ground",
+        "fg": "text/small-print",
+        "bg": "ground/second",
+        "kind": "text",
+        "size": 13,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Link in body text, second ground",
+        "fg": "text/link",
+        "bg": "ground/second",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Link that stands alone, second ground",
+        "fg": "action/default",
+        "bg": "ground/second",
+        "kind": "text",
+        "size": 17,
+        "weight": 600,
+        "modes": ["bright"]
+      },
+      {"name": "Any word on the mist", "fg": "text/primary", "bg": "ground/mist", "kind": "text", "size": 17, "weight": 400, "modes": ["bright"]},
+      {
+        "name": "Body text, dark panel",
+        "fg": "text/on-dark",
+        "bg": "ground/dark",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Label, dark panel",
+        "fg": "text/on-dark",
+        "bg": "ground/dark",
+        "kind": "text",
+        "size": 13,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Link, dark panel",
+        "fg": "action/on-dark",
+        "bg": "ground/dark",
+        "kind": "text",
+        "size": 17,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Button label",
+        "fg": "action/label",
+        "bg": "action/default",
+        "kind": "text",
+        "size": 16,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Button label, hover",
+        "fg": "action/label",
+        "bg": "action/hover",
+        "kind": "text",
+        "size": 16,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Button label, pressed",
+        "fg": "action/label",
+        "bg": "action/pressed",
+        "kind": "text",
+        "size": 16,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Button label, switched off",
+        "fg": "action/disabled-label",
+        "bg": "action/disabled-fill",
+        "kind": "text",
+        "size": 16,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Dark panel button label",
+        "fg": "action/on-dark-label",
+        "bg": "action/on-dark-fill",
+        "kind": "text",
+        "size": 16,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Dark panel button, hover",
+        "fg": "action/on-dark-label",
+        "bg": "action/on-dark-fill-hover",
+        "kind": "text",
+        "size": 16,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Dark panel button, pressed",
+        "fg": "action/on-dark-label",
+        "bg": "action/on-dark-fill-pressed",
+        "kind": "text",
+        "size": 16,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Dark panel button, switched off",
+        "fg": "action/on-dark-disabled-label",
+        "bg": "action/on-dark-disabled-fill",
+        "kind": "text",
+        "size": 16,
+        "weight": 600,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Typed text in a field",
+        "fg": "field/text",
+        "bg": "field/fill",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Placeholder in a field",
+        "fg": "field/placeholder",
+        "bg": "field/fill",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Value in a switched-off field",
+        "fg": "field/disabled-text",
+        "bg": "field/disabled-fill",
+        "kind": "text",
+        "size": 17,
+        "weight": 400,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {
+        "name": "Error message, first ground",
+        "fg": "status/error-text",
+        "bg": "ground/first",
+        "kind": "text",
+        "size": 15,
+        "weight": 500,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {"name": "Focus ring, first ground", "fg": "focus/ring", "bg": "ground/first", "kind": "edge", "modes": ["bright", "blue", "volt"]},
+      {"name": "Field edge, first ground", "fg": "border/field", "bg": "ground/first", "kind": "edge", "modes": ["bright", "blue", "volt"]},
+      {
+        "name": "Error message, second ground",
+        "fg": "status/error-text",
+        "bg": "ground/second",
+        "kind": "text",
+        "size": 15,
+        "weight": 500,
+        "modes": ["bright", "blue", "volt"]
+      },
+      {"name": "Focus ring, second ground", "fg": "focus/ring", "bg": "ground/second", "kind": "edge", "modes": ["bright", "blue", "volt"]},
+      {"name": "Field edge, second ground", "fg": "border/field", "bg": "ground/second", "kind": "edge", "modes": ["bright", "blue", "volt"]},
+      {"name": "Focus ring, dark panel", "fg": "focus/ring-on-dark", "bg": "ground/dark", "kind": "edge", "modes": ["bright", "blue", "volt"]},
+      {
+        "name": "Your product's name on the volt",
+        "fg": "brand/ink",
+        "bg": "brand/volt",
+        "kind": "text",
+        "size": 15,
+        "weight": 700,
+        "modes": ["bright"]
+      },
+      {"name": "Chip, error, first ground", "fg": "status/error", "bg": "ground/first", "kind": "mark", "modes": ["bright"]},
+      {"name": "Chip, error, second ground", "fg": "status/error", "bg": "ground/second", "kind": "mark", "modes": ["bright"]},
+      {"name": "Glyph on the error chip", "fg": "brand/white", "bg": "status/error", "kind": "mark", "modes": ["bright"]},
+      {"name": "Chip, warning, first ground", "fg": "status/warning", "bg": "ground/first", "kind": "mark", "modes": ["bright"]},
+      {"name": "Chip, warning, second ground", "fg": "status/warning", "bg": "ground/second", "kind": "mark", "modes": ["bright"]},
+      {"name": "Glyph on the warning chip", "fg": "brand/white", "bg": "status/warning", "kind": "mark", "modes": ["bright"]},
+      {"name": "Chip, success, first ground", "fg": "status/success", "bg": "ground/first", "kind": "mark", "modes": ["bright"]},
+      {"name": "Chip, success, second ground", "fg": "status/success", "bg": "ground/second", "kind": "mark", "modes": ["bright"]},
+      {"name": "Glyph on the success chip", "fg": "brand/white", "bg": "status/success", "kind": "mark", "modes": ["bright"]},
+      {"name": "Chip, info, first ground", "fg": "status/info", "bg": "ground/first", "kind": "mark", "modes": ["bright"]},
+      {"name": "Chip, info, second ground", "fg": "status/info", "bg": "ground/second", "kind": "mark", "modes": ["bright"]},
+      {"name": "Glyph on the info chip", "fg": "brand/white", "bg": "status/info", "kind": "mark", "modes": ["bright"]},
+      {"name": "Poor band, first ground", "fg": "score/poor", "bg": "ground/first", "kind": "mark", "modes": ["bright"]},
+      {"name": "Poor band, second ground", "fg": "score/poor", "bg": "ground/second", "kind": "mark", "modes": ["bright"]},
+      {"name": "Below average band, first ground", "fg": "score/below-average", "bg": "ground/first", "kind": "mark", "modes": ["bright"]},
+      {"name": "Below average band, second ground", "fg": "score/below-average", "bg": "ground/second", "kind": "mark", "modes": ["bright"]},
+      {"name": "Average band, first ground", "fg": "score/average", "bg": "ground/first", "kind": "carried", "modes": ["bright"]},
+      {"name": "Average band, second ground", "fg": "score/average", "bg": "ground/second", "kind": "carried", "modes": ["bright"]},
+      {"name": "Strong band, first ground", "fg": "score/strong", "bg": "ground/first", "kind": "mark", "modes": ["bright"]},
+      {"name": "Strong band, second ground", "fg": "score/strong", "bg": "ground/second", "kind": "mark", "modes": ["bright"]},
+      {"name": "Mixed review, first ground", "fg": "review/mixed", "bg": "ground/first", "kind": "carried", "modes": ["bright"]},
+      {"name": "Mixed review, second ground", "fg": "review/mixed", "bg": "ground/second", "kind": "carried", "modes": ["bright"]}
+    ]
+  },
+  "retired": {
+    "#CDEB6A": "The old Lime. Use the volt #BBFF4F"
+  }
+}

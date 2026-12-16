@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Scatter: How do two measures relate?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M2.5 2.5V21.5H21.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5.5" cy="17.75" r="1.5"/><circle cx="7.3" cy="13.7" r="1.5"/><circle cx="10" cy="17" r="1.5"/><circle cx="10.9" cy="11.6" r="1.5"/><circle cx="14.2" cy="14" r="1.5"/><circle cx="15.1" cy="8.6" r="1.5"/><circle cx="18.7" cy="11" r="1.5"/><circle cx="20.5" cy="5.6" r="1.5"/></g>
+  <g class="tone-signal" fill="currentColor"><circle cx="7.9" cy="4.7" r="1.5"/></g>
+</svg>

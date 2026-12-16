@@ -1,0 +1,187 @@
+/* Anatomi components: type, button, field, result card, ranking.
+   Load ../tokens/anatomi-tokens.css first. Every colour below is a role, so a section's
+   data-mode ("bright", "blue" or "volt") recolours everything inside it.
+   A White or Paper card inside a bold section takes data-mode="bright" again.
+   Typefaces are named, never shipped: install or license them yourself. */
+
+/* ---------- Type ----------
+   Sizes move evenly between a 390 px and a 1280 px window. */
+.a-display, .a-h1, .a-h2, .a-h3 {
+  margin: 0;
+  font-family: var(--font-latin);
+  color: var(--color-text-primary);
+  text-wrap: balance;
+}
+.a-display { font-weight: 800; font-size: clamp(43px, calc(43px + 25 * (100vw - 390px) / 890), 68px); line-height: 1.05; letter-spacing: -0.02em; }
+.a-h1 { font-weight: 700; font-size: clamp(34px, calc(34px + 14 * (100vw - 390px) / 890), 48px); line-height: 1.1; letter-spacing: -0.01em; }
+.a-h2 { font-weight: 700; font-size: clamp(27px, calc(27px + 7 * (100vw - 390px) / 890), 34px); line-height: 1.15; }
+.a-h3 { font-weight: 700; font-size: clamp(21px, calc(21px + 3 * (100vw - 390px) / 890), 24px); line-height: 1.25; }
+.a-lead, .a-body, .a-small { margin: 0; font-family: var(--font-text); max-width: 28em; text-wrap: pretty; }
+.a-lead { font-weight: 500; font-size: clamp(19px, calc(19px + (100vw - 390px) / 890), 20px); line-height: 1.4; color: var(--color-text-secondary); }
+.a-body { font-size: 17px; line-height: 1.5; color: var(--color-text-primary); }
+.a-small { font-size: 15px; line-height: 1.5; color: var(--color-text-small-print); }
+.a-label { margin: 0; font: 600 13px/1.3 var(--font-latin); color: var(--color-text-muted); }
+
+/* ---------- Button ----------
+   48 px tall, 2 px corner. Colour is the only thing that changes between states. */
+.a-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-12);
+  box-sizing: border-box;
+  min-height: 48px;
+  padding: 0 var(--space-control);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--color-action-default);
+  color: var(--color-action-label);
+  font: 600 16px/1.3 var(--font-latin);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--duration-state) var(--ease-settle);
+}
+.a-button:hover, .a-button.is-hover { background: var(--color-action-hover); }
+.a-button:hover { transition-duration: 80ms; }
+.a-button:active, .a-button.is-pressed { background: var(--color-action-pressed); transition-duration: 0ms; }
+
+/* On an Ink panel, put .a-on-dark on the panel. The button turns volt. */
+.a-on-dark .a-button { background: var(--color-action-on-dark-fill); color: var(--color-action-on-dark-label); }
+.a-on-dark .a-button:hover, .a-on-dark .a-button.is-hover { background: var(--color-action-on-dark-fill-hover); }
+.a-on-dark .a-button:active, .a-on-dark .a-button.is-pressed { background: var(--color-action-on-dark-fill-pressed); }
+
+/* Switched off: palette colours with a readable label, never opacity. */
+.a-button:disabled, .a-button[aria-disabled="true"] {
+  background: var(--color-action-disabled-fill);
+  color: var(--color-action-disabled-label);
+  cursor: not-allowed;
+}
+.a-on-dark .a-button:disabled, .a-on-dark .a-button[aria-disabled="true"] {
+  background: var(--color-action-on-dark-disabled-fill);
+  color: var(--color-action-on-dark-disabled-label);
+}
+
+/* A link that stands alone, outside body text. */
+.a-link { font: 600 16px/1.3 var(--font-latin); color: var(--color-text-link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+/* ---------- Focus ---------- */
+.a-button:focus-visible, .a-button.is-focus,
+.a-link:focus-visible,
+.a-field__input:focus-visible, .a-field__input.is-focus {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: var(--space-2);
+}
+.a-on-dark :is(.a-button, .a-link, .a-field__input):is(:focus-visible, .is-focus) { outline-color: var(--color-focus-ring-on-dark); }
+
+/* ---------- Field ----------
+   A White sheet on every ground. */
+.a-field { display: grid; gap: var(--space-tight); }
+.a-field__label { font: 600 13px/1.3 var(--font-latin); color: var(--color-text-primary); }
+.a-field__input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 var(--space-control);
+  border: 1px solid var(--color-border-field);
+  border-radius: var(--radius-control);
+  background: var(--color-field-fill);
+  color: var(--color-field-text);
+  font: 400 17px/1.5 var(--font-text);
+  appearance: none;
+}
+textarea.a-field__input { min-height: 96px; padding-block: var(--space-8); resize: vertical; }
+.a-field__input::placeholder { color: var(--color-field-placeholder); opacity: 1; }
+.a-field__input[aria-invalid="true"] { border: 2px solid var(--color-status-error); padding: 0 calc(var(--space-control) - 1px); }
+.a-field__input:disabled {
+  border-color: var(--color-field-disabled-border);
+  background: var(--color-field-disabled-fill);
+  color: var(--color-field-disabled-text);
+  -webkit-text-fill-color: var(--color-field-disabled-text);
+  opacity: 1;
+  cursor: not-allowed;
+}
+/* The message says what to do. The "!" chip means it never rests on colour alone. */
+.a-field__error { display: flex; align-items: flex-start; gap: var(--space-tight); margin: 0; font: 400 15px/1.4 var(--font-text); color: var(--color-status-error-text); }
+.a-field__error::before {
+  content: "!" / "Error:";
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-control);
+  background: var(--color-status-error-text);
+  color: var(--white);
+  font: 700 13px/1 var(--font-latin);
+}
+[data-mode="blue"] .a-field__error::before { color: var(--blue-700); }
+[data-mode="bright"] .a-field__error::before { color: var(--white); }
+
+/* ---------- Score ----------
+   Western digits, Plus Jakarta Sans, tabular, always plain Ink. In a right-to-left
+   line wrap it in <bdi dir="ltr">. */
+.a-score { font-family: var(--font-latin); font-weight: 600; font-variant-numeric: tabular-nums; color: var(--color-text-primary); white-space: nowrap; }
+.a-score--big { font-weight: 800; font-size: 56px; line-height: 1; letter-spacing: -0.02em; }
+.a-score--big .a-score__of { margin-left: 0.06em; font-size: 0.5em; font-weight: 600; letter-spacing: 0; color: var(--color-text-muted); }
+
+/* The band: a four-bar mark and a word. The colour is never alone and never under type.
+   <span class="a-band" data-band="average"><svg class="a-bars">…</svg>Average</span> */
+.a-band { display: inline-flex; align-items: center; gap: var(--space-tight); font: 600 13px/1.3 var(--font-latin); color: var(--color-text-primary); white-space: nowrap; }
+.a-bars { flex: none; width: 16px; height: 16px; fill: var(--color-score-empty); }
+[data-band="poor"] { --band: var(--color-score-poor); }
+[data-band="below-average"] { --band: var(--color-score-below-average); }
+[data-band="average"] { --band: var(--color-score-average); }
+[data-band="strong"] { --band: var(--color-score-strong); }
+[data-band="poor"] .a-bars rect:nth-child(-n + 1),
+[data-band="below-average"] .a-bars rect:nth-child(-n + 2),
+[data-band="average"] .a-bars rect:nth-child(-n + 3),
+[data-band="strong"] .a-bars rect { fill: var(--band); }
+
+/* The reader's own product: the volt under its name. Once in a view, never under a
+   score, never on the leader. Leave it out when the reader's product ranks first. */
+.a-yours { display: inline-block; padding: 3px 7px; border-radius: var(--radius-control); background: var(--color-signal); color: var(--color-brand-ink); font-weight: 700; }
+
+/* The "Fix first" tag: White, Ink outline. */
+.a-tag { display: inline-block; box-sizing: border-box; padding: 7px 10px; border: 1.5px solid var(--color-brand-ink); border-radius: var(--radius-control); background: var(--color-brand-white); color: var(--color-brand-ink); font: 700 14px/1.2 var(--font-latin); }
+
+/* ---------- Result card ---------- */
+.a-card { display: grid; gap: var(--space-item); box-sizing: border-box; padding: var(--space-32); border-radius: var(--radius-control); background: var(--color-ground-second); color: var(--color-text-primary); }
+.a-card--white { background: var(--color-ground-first); }
+.a-card__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-8) var(--space-16); }
+.a-card__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-16); padding-top: var(--space-item); border-top: 1px solid var(--neutral-200); }
+.a-verdict { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-item); }
+.a-verdict__side { display: grid; justify-items: start; gap: var(--space-16); }
+/* Both names sit on one line whether or not one of them carries the volt. */
+.a-verdict__name { display: flex; align-items: center; min-height: 28px; font: 600 16px/1.3 var(--font-latin); }
+.a-gap { font: 700 24px/1.25 var(--font-latin); font-variant-numeric: tabular-nums; }
+
+/* ---------- Ranking ---------- */
+.a-ranking { margin: 0; padding: 0; list-style: none; }
+.a-ranking__row {
+  display: grid;
+  grid-template-columns: minmax(120px, 1.1fr) minmax(0, 3fr) 4.2em 136px;
+  align-items: center;
+  column-gap: var(--space-item);
+  min-height: 56px;
+  border-top: 1px solid var(--neutral-100);
+  font: 600 16px/1.3 var(--font-latin);
+  color: var(--color-text-primary);
+}
+.a-ranking__bar { height: 14px; background: var(--color-score-track); }
+.a-ranking__bar::before { content: ""; display: block; width: calc(var(--score) * 10%); height: 100%; border-radius: 0 var(--radius-control) var(--radius-control) 0; background: var(--band); }
+.a-ranking .a-score { text-align: right; }
+/* Pull the volt back so the name inside it lines up with the other names. */
+.a-ranking .a-yours { margin-left: -7px; }
+
+@media (max-width: 640px) {
+  .a-card { padding: var(--space-24) var(--space-16); }
+  .a-verdict { gap: var(--space-16); }
+  .a-score--big { font-size: 48px; }
+  .a-ranking__row { grid-template-columns: 1fr auto; gap: 10px var(--space-16); padding: 14px 0; }
+  .a-ranking__bar { grid-column: 1; grid-row: 2; }
+  .a-ranking .a-band { min-width: 124px; }
+  .a-ranking .a-yours { margin-left: 0; }
+}
+[dir="rtl"] .a-ranking__bar::before { border-radius: var(--radius-control) 0 0 var(--radius-control); }
+@media (prefers-reduced-motion: reduce) { .a-button { transition-duration: 0ms; } }

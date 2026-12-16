@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Area: How much has built up?</title>
+  <g class="tone-rest" fill="currentColor" opacity="0.34"><path d="M2 18.25L3.25 18.25L7.312 16L11.375 16.75L15.438 13.75L19.5 11.5L22 11.5L22 22L2 22Z"/></g>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M3.25 15L7.312 12.75L11.375 13.5L15.352 10.563" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="tone-signal" fill="currentColor"><circle cx="19.5" cy="8.25" r="2.5"/></g>
+</svg>

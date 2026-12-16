@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Split: Where does the flow split?</title>
+  <g class="tone-rest" fill="currentColor" opacity="0.34"><path d="M6 14C12 14 12 15 18 15V20C12 20 12 19 6 19Z"/></g>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M2.72 5H4.28A0.72 0.72 0 0 1 5 5.72V18.28A0.72 0.72 0 0 1 4.28 19H2.72A0.72 0.72 0 0 1 2 18.28V5.72A0.72 0.72 0 0 1 2.72 5Z"/><path d="M19.72 2H21.28A0.72 0.72 0 0 1 22 2.72V9.28A0.72 0.72 0 0 1 21.28 10H19.72A0.72 0.72 0 0 1 19 9.28V2.72A0.72 0.72 0 0 1 19.72 2Z"/><path d="M19.72 15H21.28A0.72 0.72 0 0 1 22 15.72V19.28A0.72 0.72 0 0 1 21.28 20H19.72A0.72 0.72 0 0 1 19 19.28V15.72A0.72 0.72 0 0 1 19.72 15Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M6 5C12 5 12 2 18 2V10C12 10 12 13 6 13Z"/></g>
+</svg>

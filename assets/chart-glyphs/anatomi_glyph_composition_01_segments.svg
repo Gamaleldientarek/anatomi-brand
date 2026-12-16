@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Segments: How does the whole split?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M12 7H17.4V17H12V7Z"/><path d="M18.4 7H19.6A2.4 2.4 0 0 1 22 9.4V14.6A2.4 2.4 0 0 1 19.6 17H18.4V7Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M4.4 7H11V17H4.4A2.4 2.4 0 0 1 2 14.6V9.4A2.4 2.4 0 0 1 4.4 7Z"/></g>
+</svg>

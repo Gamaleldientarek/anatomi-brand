@@ -1,0 +1,76 @@
+/* Anatomi motion: calm and exact.
+   Each duration is a spacing step read as 20 ms a pixel. Travel is 8 to 24 px. Nothing bounces, loops or marks number 1.
+   Works with anatomi-motion.js. Without the script every element is simply visible, at its true value. */
+
+:root {
+  --duration-press: 80ms;    /* 4 px step: hover, and the second screen after the first */
+  --duration-state: 160ms;   /* 8 px: release, fades, reduced motion */
+  --duration-enter: 240ms;   /* 12 px: a verdict, a small panel */
+  --duration-move: 320ms;    /* 16 px: a card, a screen */
+  --duration-reveal: 480ms;  /* 24 px: a large section */
+  --duration-fill: 640ms;    /* 32 px step: a bar drawing, a score counting */
+  --ease-settle: cubic-bezier(0.2, 0, 0, 1);  /* every arrival and change of state */
+  --ease-leave: cubic-bezier(0.4, 0, 1, 1);   /* only what leaves for good */
+}
+
+@keyframes anm-rise { from { opacity: 0; transform: translateY(var(--anm-travel)); } }
+@keyframes anm-fade { from { opacity: 0; } }
+@keyframes anm-draw { from { transform: scaleX(0); } }
+@keyframes anm-out  { to { opacity: 0; transform: translateY(var(--anm-travel)); } }
+
+/* Waiting. The script adds .anm to <html>, so nothing is hidden when it does not run. */
+.anm [data-anm="rise"]:not(.is-in),
+.anm [data-anm="pair"]:not(.is-in) :is([data-anm="screen"], [data-anm="verdict"]) { opacity: 0; }
+
+/* One block arrives. Steps: enter 12 px, move 16 px (default), reveal 24 px. */
+[data-anm="rise"] { --anm-travel: 16px; --anm-time: var(--duration-move); }
+[data-anm="rise"][data-anm-step="enter"] { --anm-travel: 12px; --anm-time: var(--duration-enter); }
+[data-anm="rise"][data-anm-step="reveal"] { --anm-travel: 24px; --anm-time: var(--duration-reveal); }
+[data-anm="rise"].is-in { animation: anm-rise var(--anm-time) var(--ease-settle) backwards; }
+
+/* Two screens, then one verdict: 640 ms in all. Source order is reading order, so dir="rtl" starts on the right. */
+[data-anm="pair"] [data-anm="screen"] { --anm-travel: 16px; }
+[data-anm="pair"] [data-anm="verdict"] { --anm-travel: 12px; }
+[data-anm="pair"].is-in [data-anm="screen"] { animation: anm-rise var(--duration-move) var(--ease-settle) backwards; }
+[data-anm="pair"].is-in [data-anm="screen"] ~ [data-anm="screen"] { animation-delay: var(--duration-press); }
+[data-anm="pair"].is-in [data-anm="verdict"] {
+  animation: anm-rise var(--duration-enter) var(--ease-settle) calc(var(--duration-press) + var(--duration-move)) backwards;
+}
+
+/* A bar. The fill is the child, or ::before as in .a-ranking__bar, already at its true width. It draws from the reading edge. */
+[data-anm="bar"] { display: block; overflow: hidden; }
+[data-anm="bar"] > * { display: block; height: 100%; }
+[data-anm="bar"] > *, [data-anm="bar"]::before { transform-origin: 0 50%; }
+[data-anm="bar"]:dir(rtl) > *, [data-anm="bar"]:dir(rtl)::before { transform-origin: 100% 50%; }
+.anm [data-anm="bar"]:not(.is-in) > *, .anm [data-anm="bar"]:not(.is-in)::before { transform: scaleX(0); }
+[data-anm="bar"].is-in > *, [data-anm="bar"].is-in::before { animation: anm-draw var(--duration-fill) var(--ease-settle) var(--anm-wait, 0ms) backwards; }
+
+/* A score. The true figure stays in the page; while it counts, a visual copy lies over it. */
+[data-anm="score"] { position: relative; display: inline-block; font-variant-numeric: tabular-nums; }
+[data-anm="score"].is-counting { -webkit-text-fill-color: transparent; }
+
+/* Leaving for good: one step shorter than the 240 ms entrance. */
+.anm-leaving { --anm-travel: 8px; animation: anm-out var(--duration-state) var(--ease-leave) forwards; }
+
+/* A brand button: only the fill changes. Hover 80 ms, press at once, release 160 ms. Never transform, never fade the ring. */
+.anm-button { transition: background-color var(--duration-state) var(--ease-settle); }
+.anm-button:hover { transition-duration: var(--duration-press); }
+.anm-button:active { transition-duration: 0s; }
+
+/* Less motion: nothing travels, each arrival is a 160 ms fade in place, values are there at once. */
+@media (prefers-reduced-motion: reduce) {
+  [data-anm="rise"].is-in,
+  [data-anm="pair"].is-in [data-anm="screen"],
+  [data-anm="pair"].is-in [data-anm="screen"] ~ [data-anm="screen"],
+  [data-anm="pair"].is-in [data-anm="verdict"] { animation: anm-fade var(--duration-state) linear backwards; }
+  .anm [data-anm="bar"]:not(.is-in) > *, .anm [data-anm="bar"]:not(.is-in)::before { transform: none; }
+  [data-anm="bar"].is-in > *, [data-anm="bar"].is-in::before { animation: none; }
+  .anm-leaving { --anm-travel: 0; animation-timing-function: linear; }
+}
+
+/* Paper shows the finished page. */
+@media print {
+  .anm [data-anm], .anm [data-anm] * { animation: none !important; }
+  .anm [data-anm="rise"], .anm [data-anm="screen"], .anm [data-anm="verdict"] { opacity: 1 !important; }
+  .anm [data-anm="bar"] > *, .anm [data-anm="bar"]::before { transform: none !important; animation: none !important; }
+}

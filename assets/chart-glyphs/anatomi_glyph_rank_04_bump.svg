@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Bump: Who moved up?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M3.25 4.5L19.5 4.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19.5" cy="4.5" r="2.5"/><path d="M3.25 12C6.094 12 7.942 12.919 9.492 14.113" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="round"/><circle cx="3.25" cy="12" r="1.25"/><path d="M13.258 17.387C14.808 18.581 16.656 19.5 19.5 19.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="round"/><circle cx="19.5" cy="19.5" r="2.5"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M3.25 19.5C11.375 19.5 11.375 12 19.5 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19.5" cy="12" r="2.5"/></g>
+</svg>

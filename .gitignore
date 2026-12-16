@@ -1,0 +1,15 @@
+# Licensed fonts never enter this repository
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.ttc
+.env*
+*.pem
+*.key
+.DS_Store
+__pycache__/
+*.pyc
+receipts/
+review-receipts/
+evals-workspace/

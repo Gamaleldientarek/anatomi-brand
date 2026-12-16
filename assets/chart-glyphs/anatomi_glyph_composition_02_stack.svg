@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Stack: How does the mix change?</title>
+  <g class="tone-rest" fill="currentColor" opacity="0.34"><path d="M2 14.8H8V22H2V14.8Z"/><path d="M9 13.2H15V22H9V13.2Z"/><path d="M16 12.5H22V22H16V12.5Z"/></g>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M3.44 10H6.56A1.44 1.44 0 0 1 8 11.44V13.8H2V11.44A1.44 1.44 0 0 1 3.44 10Z"/><path d="M10.44 6H13.56A1.44 1.44 0 0 1 15 7.44V12.2H9V7.44A1.44 1.44 0 0 1 10.44 6Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M17.44 3H20.56A1.44 1.44 0 0 1 22 4.44V11.5H16V4.44A1.44 1.44 0 0 1 17.44 3Z"/></g>
+</svg>

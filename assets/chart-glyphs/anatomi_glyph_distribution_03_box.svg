@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Box: What is the typical range?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M2.5 10.5V14.5M2.5 12.5H5.996" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.919 8H8.992V17H7.919A1.923 1.923 0 0 1 5.996 15.077V9.923A1.923 1.923 0 0 1 7.919 8Z"/><path d="M9.992 8H12.084A1.923 1.923 0 0 1 14.007 9.923V15.077A1.923 1.923 0 0 1 12.084 17H9.992V8Z"/><path d="M14.007 12.5H17.503M17.503 10.5V14.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="tone-signal" fill="currentColor"><circle cx="20.5" cy="12.5" r="1.5"/></g>
+</svg>

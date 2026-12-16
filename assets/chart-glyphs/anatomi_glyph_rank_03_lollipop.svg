@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Lollipop: How close is the field?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><circle cx="4.125" cy="6.125" r="2.125"/><path d="M3.625 6.125H4.625V22H3.625V6.125Z"/><circle cx="9.375" cy="7.325" r="2.125"/><path d="M8.875 7.325H9.875V22H8.875V7.325Z"/><circle cx="19.875" cy="9.725" r="2.125"/><path d="M19.375 9.725H20.375V22H19.375V9.725Z"/></g>
+  <g class="tone-signal" fill="currentColor"><circle cx="14.625" cy="8.325" r="2.125"/><path d="M14.125 8.325H15.125V22H14.125V8.325Z"/></g>
+</svg>

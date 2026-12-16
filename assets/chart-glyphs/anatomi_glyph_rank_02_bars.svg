@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Bars: Where do we stand?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M2 2H20.98A1.02 1.02 0 0 1 22 3.02V5.23A1.02 1.02 0 0 1 20.98 6.25H2V2Z"/><path d="M2 7.25H16.18A1.02 1.02 0 0 1 17.2 8.27V10.48A1.02 1.02 0 0 1 16.18 11.5H2V7.25Z"/><path d="M2 17.75H7.78A1.02 1.02 0 0 1 8.8 18.77V20.98A1.02 1.02 0 0 1 7.78 22H2V17.75Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M2 12.5H12.58A1.02 1.02 0 0 1 13.6 13.52V15.73A1.02 1.02 0 0 1 12.58 16.75H2V12.5Z"/></g>
+</svg>

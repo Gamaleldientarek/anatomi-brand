@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Line: Is it improving?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M3.25 18L7.312 14.25L11.375 15.75L15.438 10.5L16.01 9.972" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="tone-signal" fill="currentColor"><circle cx="19.5" cy="6.75" r="2.5"/></g>
+</svg>

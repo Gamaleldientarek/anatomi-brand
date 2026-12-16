@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Time: Which step takes longest?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M2.96 3H6.04A0.96 0.96 0 0 1 7 3.96V6.04A0.96 0.96 0 0 1 6.04 7H2.96A0.96 0.96 0 0 1 2 6.04V3.96A0.96 0.96 0 0 1 2.96 3Z"/><path d="M16.96 17H21.04A0.96 0.96 0 0 1 22 17.96V20.04A0.96 0.96 0 0 1 21.04 21H16.96A0.96 0.96 0 0 1 16 20.04V17.96A0.96 0.96 0 0 1 16.96 17Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M7.96 10H15.04A0.96 0.96 0 0 1 16 10.96V13.04A0.96 0.96 0 0 1 15.04 14H7.96A0.96 0.96 0 0 1 7 13.04V10.96A0.96 0.96 0 0 1 7.96 10Z"/></g>
+</svg>

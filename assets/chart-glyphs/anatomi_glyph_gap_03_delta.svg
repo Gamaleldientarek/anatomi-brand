@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Delta: Where are we ahead, where behind?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M2.5 12.5L21.5 12.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.768 4H4.432A0.768 0.768 0 0 1 5.2 4.768V11H2V4.768A0.768 0.768 0 0 1 2.768 4Z"/><path d="M6.968 8H8.632A0.768 0.768 0 0 1 9.4 8.768V11H6.2V8.768A0.768 0.768 0 0 1 6.968 8Z"/><path d="M10.4 14H13.6V16.232A0.768 0.768 0 0 1 12.832 17H11.168A0.768 0.768 0 0 1 10.4 16.232V14Z"/><path d="M19.568 6H21.232A0.768 0.768 0 0 1 22 6.768V11H18.8V6.768A0.768 0.768 0 0 1 19.568 6Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M14.6 14H17.8V21.232A0.768 0.768 0 0 1 17.032 22H15.368A0.768 0.768 0 0 1 14.6 21.232V14Z"/></g>
+</svg>

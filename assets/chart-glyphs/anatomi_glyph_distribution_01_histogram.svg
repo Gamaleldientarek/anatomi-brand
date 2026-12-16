@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Histogram: Where does the field sit?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M2.48 19.143H3.52A0.48 0.48 0 0 1 4 19.623V22H2V19.623A0.48 0.48 0 0 1 2.48 19.143Z"/><path d="M5.48 14.857H6.52A0.48 0.48 0 0 1 7 15.337V22H5V15.337A0.48 0.48 0 0 1 5.48 14.857Z"/><path d="M8.48 9.143H9.52A0.48 0.48 0 0 1 10 9.623V22H8V9.623A0.48 0.48 0 0 1 8.48 9.143Z"/><path d="M11.48 2H12.52A0.48 0.48 0 0 1 13 2.48V22H11V2.48A0.48 0.48 0 0 1 11.48 2Z"/><path d="M17.48 13.429H18.52A0.48 0.48 0 0 1 19 13.909V22H17V13.909A0.48 0.48 0 0 1 17.48 13.429Z"/><path d="M20.48 17.714H21.52A0.48 0.48 0 0 1 22 18.194V22H20V18.194A0.48 0.48 0 0 1 20.48 17.714Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M14.48 7.714H15.52A0.48 0.48 0 0 1 16 8.194V22H14V8.194A0.48 0.48 0 0 1 14.48 7.714Z"/></g>
+</svg>

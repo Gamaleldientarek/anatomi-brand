@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Matrix: Which apps and journeys are covered?</title>
+  <g class="tone-rest" fill="currentColor" opacity="0.34"><circle cx="12" cy="3.5" r="1.5"/><circle cx="20.5" cy="7.75" r="1.5"/><circle cx="7.75" cy="12" r="1.5"/><circle cx="16.25" cy="16.25" r="1.5"/><circle cx="20.5" cy="16.25" r="1.5"/><circle cx="16.25" cy="20.5" r="1.5"/><circle cx="20.5" cy="20.5" r="1.5"/></g>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><circle cx="3.5" cy="3.5" r="1.5"/><circle cx="7.75" cy="3.5" r="1.5"/><circle cx="16.25" cy="3.5" r="1.5"/><circle cx="20.5" cy="3.5" r="1.5"/><circle cx="3.5" cy="7.75" r="1.5"/><circle cx="7.75" cy="7.75" r="1.5"/><circle cx="12" cy="7.75" r="1.5"/><circle cx="16.25" cy="7.75" r="1.5"/><circle cx="3.5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="16.25" cy="12" r="1.5"/><circle cx="20.5" cy="12" r="1.5"/><circle cx="3.5" cy="16.25" r="1.5"/><circle cx="7.75" cy="16.25" r="1.5"/><circle cx="12" cy="16.25" r="1.5"/><circle cx="3.5" cy="20.5" r="1.5"/><circle cx="7.75" cy="20.5" r="1.5"/></g>
+  <g class="tone-signal" fill="currentColor"><circle cx="12" cy="20.5" r="1.5"/></g>
+</svg>

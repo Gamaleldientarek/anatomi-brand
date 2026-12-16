@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Gauge: What is the score out of ten?</title>
+  <g class="tone-rest" fill="currentColor" opacity="0.34"><path d="M19.973 8.465A10 10 0 0 1 21.142 18.552A0.96 0.96 0 0 1 19.785 18.994L17.97 17.947A0.96 0.96 0 0 1 17.56 16.755A6 6 0 0 0 16.897 11.034A0.96 0.96 0 0 1 17.024 9.779L18.551 8.345A0.96 0.96 0 0 1 19.973 8.465Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M2.858 18.552A10 10 0 0 1 17.523 6.163A0.96 0.96 0 0 1 17.732 7.576L16.396 9.19A0.96 0.96 0 0 1 15.152 9.395A6 6 0 0 0 6.44 16.755A0.96 0.96 0 0 1 6.03 17.947L4.215 18.994A0.96 0.96 0 0 1 2.858 18.552Z"/></g>
+</svg>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Anatomi post: a verdict</title>
+<link rel="stylesheet" href="../tokens/anatomi-tokens.css">
+<link rel="stylesheet" href="templates.css">
+<!-- 1080 by 1080, on White. Use it for a verdict: two whole screens, two plain scores.
+     The volt sits once, under your product's name. All content is an example. -->
+<style>
+  body { margin: 0; }
+  .post { width: 1080px; height: 1080px; padding: 88px; }
+  .label { font-size: 28px; line-height: 1.3; }
+  h1 { margin-top: 20px; font-weight: 800; font-size: 72px; line-height: 1.05; letter-spacing: -0.02em; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 56px; }
+  .side { display: grid; grid-template-columns: 208px 1fr; gap: 24px; align-items: end; }
+  .screen { width: 208px; height: 416px; border-radius: 5px; font-size: 24px; line-height: 1.35; }
+  .name { display: flex; align-items: center; height: 44px; font-weight: 600; font-size: 26px; white-space: nowrap; }
+  .name .yours { margin-left: -0.42em; }
+  .side .score { margin-top: 12px; font-size: 80px; }
+  .foot { position: absolute; left: 88px; right: 88px; bottom: 88px; display: flex; align-items: flex-end; justify-content: space-between; }
+  .note { margin-top: 20px; font-size: 24px; line-height: 1.3; }
+  .logo { width: 200px; }
+</style>
+</head>
+<body>
+<!-- The locked logo, inlined once from ../logo/. Never redraw it or edit its paths. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" fill="currentColor"><defs><g id="anatomi-logo"><path d="M336.274 217.254L331.703 196.475L267.993 197.16L258.147 217.254H209.941L291.393 51.0266H346.248L382.818 217.254H336.274ZM331.703 196.475L312.066 107.216L267.993 197.16L331.703 196.475ZM459.116 51.0266L501.694 142.593L513.14 51.0266H557.19L538.689 199.037L611.214 51.0266H817.801V90.9212H763.778V217.254H718.896V90.9212H674.846L702.639 217.254H656.095L651.524 196.475H588.15L577.969 217.254H488.206L445.628 125.688L434.182 217.254H390.132L410.91 51.0266H459.116ZM631.888 107.216L608.106 155.75H642.565L631.888 107.216ZM1042.43 51.0266L1088.98 158.024L1135.52 51.0266H1187.05V217.254H1143V152.292L1114.74 217.254H1063.21L1034.95 152.292V217.254H990.904V51.0266H1042.43ZM1241.24 51.0266V217.254H1196.36V51.0266H1241.24ZM984.587 134.14C984.587 86.8602 945.888 48.5332 898.149 48.5332C850.41 48.5332 811.711 86.8602 811.711 134.14C811.711 181.42 850.41 219.747 898.149 219.747C945.888 219.747 984.587 181.42 984.587 134.14ZM898.149 178.19C876.116 178.19 858.254 158.469 858.254 134.14C858.254 109.811 876.116 90.09 898.149 90.09C920.182 90.09 938.044 109.811 938.044 134.14C938.044 158.469 920.182 178.19 898.149 178.19Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/> <path d="M121.507 51.7736C127.86 38.8075 143.522 33.4473 156.489 39.8007L207.356 64.7256C220.323 71.0791 225.684 86.7413 219.33 99.7076L179.153 181.701C175.08 190.012 167.184 195.198 158.623 196.178L178.506 127.319C184.18 107.666 172.848 87.1343 153.195 81.4599L112.69 69.7649L121.507 51.7736Z" fill="currentColor"/> <rect x="70.6221" y="68.9863" width="108.936" height="143.597" rx="26.1446" transform="rotate(16.1049 70.6221 68.9863)" fill="currentColor"/></g></defs></svg>
+<article class="art post">
+  <p class="label">Example journey: opening an account</p>
+  <h1>Know where your product stands.</h1>
+  <div class="pair">
+    <div class="side"><div class="screen">Your app&rsquo;s<br>real screen</div><div><p class="name"><span class="yours">Your app</span></p><p class="score">6.8<span>/10</span></p></div></div>
+    <div class="side"><div class="screen">The leader&rsquo;s<br>real screen</div><div><p class="name">Example app A</p><p class="score">8.3<span>/10</span></p></div></div>
+  </div>
+  <div class="foot">
+    <div><p class="tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6H13"/><path d="M3 12H10"/><path d="M3 18H7"/><path d="M18 4V20"/><path d="M15 17L18 20L21 17"/></svg>Fix first: accessibility</p><p class="note">Example figures. Replace them with scored, dated results.</p></div>
+    <svg class="logo" viewBox="30.789 37.128 1210.451 200.039" role="img" aria-label="Anatomi"><use href="#anatomi-logo"/></svg>
+  </div>
+</article>
+</body>
+</html>

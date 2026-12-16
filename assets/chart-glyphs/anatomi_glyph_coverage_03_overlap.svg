@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Overlap: What do both cover?</title>
+  <g class="tone-rest" fill="currentColor" opacity="0.34"><path d="M2 5.12A3.12 3.12 0 0 1 5.12 2L11.88 2A3.12 3.12 0 0 1 15 5.12L15 8L10.44 8A2.44 2.44 0 0 0 8 10.44L8 15L5.12 15A3.12 3.12 0 0 1 2 11.88Z"/><path d="M16 9L18.88 9A3.12 3.12 0 0 1 22 12.12L22 18.88A3.12 3.12 0 0 1 18.88 22L12.12 22A3.12 3.12 0 0 1 9 18.88L9 16L13.56 16A2.44 2.44 0 0 0 16 13.56Z"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M10.44 9H13.56A1.44 1.44 0 0 1 15 10.44V13.56A1.44 1.44 0 0 1 13.56 15H10.44A1.44 1.44 0 0 1 9 13.56V10.44A1.44 1.44 0 0 1 10.44 9Z"/></g>
+</svg>

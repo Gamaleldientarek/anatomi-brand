@@ -1,0 +1,11 @@
+{
+  "name": "anatomi-brand",
+  "version": "1.0.0",
+  "description": "The Anatomi brand system. Strategy and claims rules, voice, approved English and Arabic lines, logo and lockups, design tokens in three modes, typography, components, lit-grid patterns, chart glyphs, brand icons, motion, templates, and a WCAG and APCA brand checker.",
+  "author": { "name": "Gamal Eldien", "url": "https://gamaleldien.com" },
+  "homepage": "https://github.com/Gamaleldientarek/anatomi-brand",
+  "repository": "https://github.com/Gamaleldientarek/anatomi-brand",
+  "license": "UNLICENSED",
+  "keywords": ["design-system", "brand", "figma", "design-tokens", "azmx", "anatomi"],
+  "skills": ["./"]
+}

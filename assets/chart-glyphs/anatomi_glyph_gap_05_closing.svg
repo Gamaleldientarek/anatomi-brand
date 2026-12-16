@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" role="img">
+  <title>Closing: Is the gap closing?</title>
+  <g class="tone-data" fill="currentColor" opacity="0.61"><path d="M3.25 6.9L8.667 6.3L14.083 6L19.5 5.4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19.5" cy="5.4" r="2.5"/></g>
+  <g class="tone-signal" fill="currentColor"><path d="M3.25 18.3L8.667 15.6L14.083 13.2L19.5 11.55" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19.5" cy="11.55" r="2.5"/></g>
+</svg>
